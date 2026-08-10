@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RepositoryUrl>https://github.com/Abderrelmsd/Slate</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/Abderrelmsd/Slate</PackageProjectUrl>
+    <PackageId>Slate</PackageId>
+    <Description>Availability, calendar and slot management for booking: resources, recurring availability with exceptions, conflict-free bookings, pluggable cancellation/no-show policies and Signal reminders.</Description>
+    <RootNamespace>Slate</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
+    <PackageReference Include="Bedrock" Version="0.1.0" />
+    <PackageReference Include="Mesh" Version="0.1.0" />
+    <PackageReference Include="Metronome" Version="0.1.0" />
+    <PackageReference Include="Signal" Version="0.1.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Slate.Tests" />
+  </ItemGroup>
+</Project>
