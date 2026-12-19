@@ -7,7 +7,7 @@ Use it for appointments, room and equipment reservations, classes and anything t
 ## Install
 
 ```bash
-dotnet add package Slate
+dotnet add package abderrelmsd.Slate
 ```
 
 ## Quick start

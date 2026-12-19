@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Slate</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Slate</PackageProjectUrl>
-    <PackageId>Slate</PackageId>
+    <PackageId>abderrelmsd.Slate</PackageId>
     <Description>Availability, calendar and slot management for booking: resources, recurring availability with exceptions, conflict-free bookings, pluggable cancellation/no-show policies and Signal reminders.</Description>
     <PackageTags>dotnet;csharp;booking;scheduling;calendar;availability;appointments</PackageTags>
     <RootNamespace>Slate</RootNamespace>
@@ -13,10 +13,10 @@
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
-    <PackageReference Include="Bedrock" Version="0.4.1" />
-    <PackageReference Include="Mesh" Version="0.1.0" />
-    <PackageReference Include="Metronome" Version="0.1.0" />
-    <PackageReference Include="Signal" Version="0.4.0" />
+    <PackageReference Include="abderrelmsd.Bedrock" Version="0.4.1" />
+    <PackageReference Include="abderrelmsd.Mesh" Version="0.1.0" />
+    <PackageReference Include="abderrelmsd.Metronome" Version="0.1.0" />
+    <PackageReference Include="abderrelmsd.Signal" Version="0.4.0" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Slate.Tests" />
