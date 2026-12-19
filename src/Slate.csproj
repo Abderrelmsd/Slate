@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Slate</PackageProjectUrl>
     <PackageId>Slate</PackageId>
     <Description>Availability, calendar and slot management for booking: resources, recurring availability with exceptions, conflict-free bookings, pluggable cancellation/no-show policies and Signal reminders.</Description>
+    <PackageTags>dotnet;csharp;booking;scheduling;calendar;availability;appointments</PackageTags>
     <RootNamespace>Slate</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
